@@ -1,6 +1,6 @@
 ﻿category,id,path,logical_size,items,date_range,risk,action,note
 A,cache-chrome-clones,/private/var/folders/5v/6clv_vkx13bg6lctxl9dy8w80000gn/X/com.google.Chrome.code_sign_clone,149 GiB,203 dirs,2026-11-25 ~ 2026-11-30,low,review,Chrome 签名残留；APFS 克隆共享块，实际释放量需验证
-A,cache-tmp-siyue,/private/tmp/siyue-*,14 GiB,137 entries,2026-10-27 ~ 2026-11-28,medium,review,含 5.8 GiB 已挂载 HFS 映像，需先卸载
+A,cache-tmp-siyue,/private/tmp/siyue-*,14 GiB,137 entries,2026-10-27 ~ 2026-11-28,medium,review,最大目录 siyue-reader-qa-1129 约 5.8 GiB；已挂载映像 siyue-question-lomount 约 801 MiB，需先卸载
 A,cache-workbuddy-migration,/Users/a1/Library/Caches/com.tencent.workbuddy.mac.BundleMigration,1.4 GiB,,2026-11-28,low,review,含 463 MiB 安装包 zip
 A,cache-lark-update,/Users/a1/Library/Application Support/LarkShell/update/update_downloading,701 MiB,,2026-11-23,low,review,更新下载缓存
 A,cache-ms-playwright,/Users/a1/Library/Caches/ms-playwright,449 MiB,,,low,keep-if-testing,浏览器自动化依赖

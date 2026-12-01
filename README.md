@@ -28,5 +28,5 @@
 ## 重要口径
 
 - `du` 给出的是**逻辑占用**。APFS 文件克隆会共享底层数据块，因此 149 GiB 的 Chrome 签名克隆目录并不代表删除后能释放 149 GiB，实际释放量需验证。
-- `/private/tmp/siyue-question-lomount`（约 5.8 GiB）是已挂载的 HFS 磁盘映像，不能直接删除目录，需要先卸载。
+- `/private/tmp/siyue-question-lomount`（约 801 MiB）是已挂载的 HFS 磁盘映像，不能直接删除目录，需要先卸载。体积最大的临时目录是 `siyue-reader-qa-1129`（约 5.8 GiB），不是挂载映像。
 - 本次扫描没有删除、移动或修改任何文件。

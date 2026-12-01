@@ -13,7 +13,7 @@
   "caveats": [
     "du reports logical size; APFS clones share blocks and can be double counted",
     "the 149 GiB Chrome code-sign clone directory may release far less than 149 GiB when deleted",
-    "siyue-question-lomount is a mounted HFS disk image and cannot be deleted as a plain directory"
+    "siyue-question-lomount (about 801 MiB) is a mounted HFS disk image and cannot be deleted as a plain directory; largest tmp dir is siyue-reader-qa-1129 (about 5.8 GiB)"
   ],
   "categories": {
     "A": { "name": "cache-temporary", "items": 10, "action": "review" },

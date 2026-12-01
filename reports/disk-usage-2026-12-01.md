@@ -47,7 +47,7 @@
 | 项目 | 大小 | 说明 |
 | --- | --- | --- |
 | Chrome 签名克隆目录（203 份） | 149 GiB 逻辑 | 典型 Chrome 代码签名残留，建议先关闭 Chrome；实际释放量需验证 |
-| `/tmp/siyue-*` 旧工作目录 | 约 8 GiB+ | 10~11 月的临时目录；其中 `siyue-question-lomount`（5.8 GiB）是已挂载的 HFS 磁盘映像，不能直接删目录，需先卸载 |
+| `/tmp/siyue-*` 旧工作目录 | 约 8 GiB+ | 10~11 月的临时目录；最大目录 `siyue-reader-qa-1129` 约 5.8 GiB；`siyue-question-lomount`（约 801 MiB）是已挂载的 HFS 磁盘映像，不能直接删目录，需先卸载 |
 | `~/Library/Caches/com.tencent.workbuddy.mac.BundleMigration` | 1.4 GiB | 含 463 MiB 安装包 `WorkBuddy-5.12.1...zip` |
 | LarkShell 更新包 `update_downloading/*.zip` | 701 MiB | 更新下载缓存 |
 | `~/Library/Caches/ms-playwright` | 449 MiB | 浏览器自动化依赖，若仍在做相关测试请保留 |
