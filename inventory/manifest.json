@@ -1,0 +1,38 @@
+{
+  "scan_date": "2026-12-01",
+  "host_os": "macOS",
+  "method": "read-only du / stat / find",
+  "files_modified": false,
+  "disk": {
+    "total_gib": 460,
+    "system_volume_used_gib": 19,
+    "data_volume_used_gib": 174,
+    "data_volume_used_percent": 42,
+    "available_gib": 243
+  },
+  "caveats": [
+    "du reports logical size; APFS clones share blocks and can be double counted",
+    "the 149 GiB Chrome code-sign clone directory may release far less than 149 GiB when deleted",
+    "siyue-question-lomount is a mounted HFS disk image and cannot be deleted as a plain directory"
+  ],
+  "categories": {
+    "A": { "name": "cache-temporary", "items": 10, "action": "review" },
+    "B": { "name": "user-backup", "items": 7, "action": "keep" },
+    "C": { "name": "application-data", "items": 6, "action": "in-app" },
+    "D": { "name": "runtime-model", "items": 5, "action": "keep-if-used" },
+    "E": { "name": "workspace-personal", "items": 3, "action": "keep" }
+  },
+  "highlights": {
+    "chrome_clone_dirs": 203,
+    "chrome_clone_logical_gib": 149,
+    "chrome_clone_date_range": "2026-11-25 ~ 2026-11-30",
+    "tmp_siyue_entries": 137,
+    "tmp_siyue_logical_gib": 14,
+    "tmp_siyue_date_range": "2026-10-27 ~ 2026-11-28"
+  },
+  "files": [
+    "reports/disk-usage-2026-12-01.md",
+    "inventory/categories.csv",
+    "inventory/large-files.csv"
+  ]
+}

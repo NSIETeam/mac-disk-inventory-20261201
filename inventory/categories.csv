@@ -1,0 +1,32 @@
+﻿category,id,path,logical_size,items,date_range,risk,action,note
+A,cache-chrome-clones,/private/var/folders/5v/6clv_vkx13bg6lctxl9dy8w80000gn/X/com.google.Chrome.code_sign_clone,149 GiB,203 dirs,2026-11-25 ~ 2026-11-30,low,review,Chrome 签名残留；APFS 克隆共享块，实际释放量需验证
+A,cache-tmp-siyue,/private/tmp/siyue-*,14 GiB,137 entries,2026-10-27 ~ 2026-11-28,medium,review,含 5.8 GiB 已挂载 HFS 映像，需先卸载
+A,cache-workbuddy-migration,/Users/a1/Library/Caches/com.tencent.workbuddy.mac.BundleMigration,1.4 GiB,,2026-11-28,low,review,含 463 MiB 安装包 zip
+A,cache-lark-update,/Users/a1/Library/Application Support/LarkShell/update/update_downloading,701 MiB,,2026-11-23,low,review,更新下载缓存
+A,cache-ms-playwright,/Users/a1/Library/Caches/ms-playwright,449 MiB,,,low,keep-if-testing,浏览器自动化依赖
+A,cache-pip,/Users/a1/Library/Caches/pip,436 MiB,,,low,review,pip 下载缓存
+A,cache-google,/Users/a1/Library/Caches/Google,377 MiB,,,low,review,浏览器缓存
+A,cache-dingtalk,/Users/a1/Library/Caches/com.alibaba.DingTalkMac,358 MiB,,,low,review,
+A,cache-music,/Users/a1/Library/Caches/com.apple.Music,348 MiB,,,low,review,
+A,cache-codex,/Users/a1/Library/Caches/Codex,141 MiB,,,low,review,
+B,backup-codex,/Users/a1/Documents/ChatGPT/历史项目恢复/Codex备份,54 GiB,,,high,keep,用户备份
+B,backup-kingstorage,/Users/a1/Documents/ChatGPT/历史项目恢复/KINGSTORAGE项目,10 GiB,,,high,keep,
+B,backup-siyue-local,/Users/a1/Documents/ChatGPT/历史项目恢复/思跃本机备份,3.7 GiB,,,high,keep,
+B,backup-restdir,/Users/a1/Documents/ChatGPT/历史项目恢复/Restic备份,1.6 GiB,,,high,keep,
+B,backup-restic-repo,/Users/a1/Documents/ChatGPT/历史项目恢复/_restic本地仓库,959 MiB,,,high,keep,
+B,backup-kingsworkplace,/Users/a1/KINGSWORKPLACE备份,17 GiB,,,high,keep,与历史项目恢复存在重复文件
+B,backup-codex-session,/Users/a1/Documents/Codex会话备份-2026-11-30,683 MiB,,,high,keep,
+C,appdata-larkshell,/Users/a1/Library/Application Support/LarkShell,6.2 GiB,,,info,in-app,应用数据
+C,appdata-wechat,/Users/a1/Library/Containers/com.tencent.xinWeChat,4.9 GiB,,,info,in-app,
+C,appdata-wework,/Users/a1/Library/Containers/com.tencent.WeWorkMac,1.1 GiB,,,info,in-app,
+C,appdata-google,/Users/a1/Library/Application Support/Google,832 MiB,,,info,in-app,
+C,appdata-dingtalk,/Users/a1/Library/Application Support/DingTalkMac,391 MiB,,,info,in-app,
+C,appdata-codex,/Users/a1/Library/Application Support/Codex,270 MiB,,,info,in-app,
+D,runtime-ollama,/Users/a1/.ollama,2.3 GiB,,,info,keep-if-used,单个模型 blob 逻辑值 2.5 GiB
+D,runtime-cache,/Users/a1/.cache,1.3 GiB,,,info,review,
+D,runtime-nuget,/Users/a1/.nuget,716 MiB,,,info,keep-if-used,
+D,runtime-codex,/Users/a1/.codex,667 MiB,,,info,keep-if-used,
+D,runtime-npm,/Users/a1/.npm,294 MiB,,,info,keep-if-used,
+E,work-workbuddy,/Users/a1/.workbuddy,2.6 GiB,,,info,keep,
+E,work-desktop,/Users/a1/Desktop,5.0 GiB,,,info,keep,
+E,work-downloads,/Users/a1/Downloads,154 MiB,,,info,keep,
